@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPL SMKN 9 MEDAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-wrapper">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">RPL SMKN 9 MEDAN</div>
+
+        <nav class="nav-links" id="mainNav">
+            <a href="#beranda">Beranda</a>
+            <a href="#kurikulum">Kurikulum</a>
+            <a href="#proyek">Karya Siswa</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+
+        <button class="hamburger-btn" id="menuBtn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar-kiri">
+        <h3>Menu Cepat</h3>
+        <ul>
+            <li><a href="#beranda">Jadwal Praktikum</a></li>
+            <li><a href="#kurikulum">Modul Pemrograman Web</a></li>
+            <li><a href="#proyek">Daftar Lab RPL</a></li>
+            <li><a href="#kontak">Info PKL & LSP</a></li>
+        </ul>
+    </aside>
+
+    <!-- KONTEN UTAMA -->
+    <main class="konten-utama" id="beranda">
+        <h2>Berita & Proyek Terbaru Kelas XII RPL</h2>
+
+        <div class="card-grid" id="proyek">
+            <article class="card">
+                <div class="card-icon">💻</div>
+                <h4>Aplikasi Inventaris QR</h4>
+                <p>Sistem peminjaman alat laboratorium berbasis web responsif dengan pemindai QR Code.</p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">🖥️</div>
+                <h4>Portal CBT Online</h4>
+                <p>Platform ujian berbasis komputer yang adaptif pada desktop lab maupun smartphone.</p>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">📚</div>
+                <h4>E-Katalog Produk PKK</h4>
+                <p>Etalase digital karya kreatif siswa jurusan Rekayasa Perangkat Lunak.</p>
+            </article>
+        </div>
+
+        <!-- KURIKULUM -->
+        <section class="kurikulum-section" id="kurikulum">
+            <h3>Kurikulum RPL</h3>
+            <p>Siswa RPL mempelajari dasar pemrograman, pembuatan website, pengelolaan database, dan pengembangan aplikasi.</p>
+            <div class="kurikulum-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Database</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- WIDGET PROMO -->
+    <aside class="widget-promo">
+        <h3>Info & Promo Lab</h3>
+        <div class="promo-box">
+            <strong>Uji Kompetensi LSP!</strong>
+            <p>Persiapkan portofolio web responsif kalian sebelum jadwal asesmen.</p>
+        </div>
+    </aside>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="kontak">
+        <p>Informasi Jurusan Rekayasa Perangkat Lunak</p>
+        <p>&copy; 2026 Jurusan RPL SMK Negeri 9 Medan - Modul Pemrograman Web Lanjut</p>
+    </footer>
+</div>
+
+<!-- LIVE CHAT BOT -->
+<div class="chat-container">
+    <button class="chat-toggle" id="chatToggle">💬</button>
+
+    <div class="chat-box" id="chatBox">
+        <div class="chat-header">
+            <div>
+                <strong>🤖 RPL AI Assistant</strong>
+                <small>Online • Siap membantu</small>
+            </div>
+            <button id="closeChat">✖</button>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="bot-message">
+                Halo! 👋 Selamat datang di website RPL SMKN 9 Medan.
+                <br><br>
+                Saya asisten virtual. Silakan tanyakan informasi tentang jurusan RPL.
+            </div>
+
+            <div class="quick-questions">
+                <button class="quick-btn">Apa itu RPL?</button>
+                <button class="quick-btn">Apa saja yang dipelajari?</button>
+                <button class="quick-btn">Apa peluang kerja RPL?</button>
+            </div>
+        </div>
+
+        <form class="chat-input" id="chatForm">
+            <input type="text" id="userInput" placeholder="Tulis pertanyaan..." autocomplete="off" required>
+            <button type="submit">➤</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
